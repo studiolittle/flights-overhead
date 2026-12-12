@@ -132,13 +132,6 @@ export interface ApiResponse {
   error: string | null;
 }
 
-export interface GeocodeResult {
-  lat: number;
-  lon: number;
-  label: string;
-  source: string;
-}
-
 /** The point the radar is centred on. */
 export interface Station {
   lat: number;
