@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Broadcast, AirplaneLanding, AirplaneTakeoff, WarningCircle } from "@phosphor-icons/react/dist/ssr";
+import { AirplaneLanding, AirplaneTakeoff, WarningCircle } from "@phosphor-icons/react/dist/ssr";
 import { bearingDeg, haversineKm, project } from "@/lib/geo";
 import { HOME_AIRPORT } from "@/lib/config";
 import type { ApiResponse, Contact } from "@/lib/types";
@@ -10,7 +10,6 @@ import { flightTitle } from "@/lib/aircraft";
 import { ageLabel } from "@/lib/format";
 import { FunFactsSpot } from "./FunFactsSpot";
 import { LearningCentre } from "./LearningCentre";
-import { ViewerCount } from "./ViewerCount";
 import { useAirportConditions } from "./useAirportConditions";
 
 /**
@@ -254,10 +253,7 @@ export function RadarConsole() {
     <main data-dashboard-ready={mounted && Boolean(data || fetchError)} className={`mx-auto flex min-h-[100dvh] max-w-[1440px] flex-col gap-5 p-4 md:p-8 ${selected && activeTab === "dashboard" ? "max-lg:pb-[calc(var(--sheet-h)+1rem)]" : ""}`}>
       <a href="#activity" className="skip-link">Skip to the flight list</a>
       <header className="flex items-start justify-between gap-4 border-b border-line pb-5">
-        <div className="flex min-w-0 items-center gap-3.5">
-          <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-accent text-on-accent shadow-sm">
-            <Broadcast size={24} weight="bold" />
-          </span>
+        <div className="flex min-w-0 items-center">
           <div className="flex flex-col gap-0.5">
             <h1 className="type-heading text-[length:var(--type-3)] text-ink">
               Flights Overhead
@@ -383,12 +379,13 @@ export function RadarConsole() {
       </div>
 
       <footer className="order-2 mt-auto flex flex-wrap items-center justify-between gap-x-6 gap-y-1 border-t border-line pt-2 text-[length:var(--type-0)] tracking-normal text-ink-dim">
-        <div className="flex flex-wrap items-center gap-x-3">
-          <a href="https://studiolittle.ca" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-accent-ink">studiolittle.ca</a>
-          <span aria-hidden="true" className="text-ink-faint">·</span>
-          <a href="https://adsb.lol" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-accent-ink">Flight data by adsb.lol</a>
-        </div>
-        <ViewerCount active={activeTab === "dashboard"} />
+        <p className="flex min-h-11 items-center">
+          <span>
+            A free project by{" "}
+            <a href="https://studiolittle.ca" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 transition-colors hover:text-accent-ink focus-visible:outline-2 focus-visible:outline-accent-ink">Studio Little</a>
+          </span>
+        </p>
+        <a href="https://adsb.lol" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-accent-ink">Flight data by adsb.lol</a>
       </footer>
     </main>
   );
