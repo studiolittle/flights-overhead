@@ -40,13 +40,13 @@ wind does not decide, and the panel says so.
 
 ## Stack
 
-Next.js (App Router) + TypeScript + Tailwind v4. Three server routes keep API
-credentials off the client and cache aggressively:
+Next.js (App Router) + TypeScript + Tailwind v4. Server routes keep API credentials
+off the client and cache aggressively:
 
 | Route | Purpose |
 | --- | --- |
 | `/api/flights` | Live positions, plus range/bearing, airframe, route and phase |
-| `/api/geocode` | Legacy postal code / place-name lookup; not used by the current UI |
+| `/api/presence` | Live viewer count, backed by Upstash Redis in production |
 | `/api/weather` | Latest CYOW METAR (wind, visibility, altimeter), cached 5 min |
 
 ### Data sources
@@ -55,8 +55,6 @@ credentials off the client and cache aggressively:
   radius, and includes registration and ICAO type code inline.
 - **[adsbdb](https://www.adsbdb.com/)** for the operator, full type name, photo
   and flight route. [hexdb](https://hexdb.io/) is the airframe fallback.
-- **[Nominatim](https://nominatim.openstreetmap.org/)** and
-  **[Zippopotam](https://zippopotam.us/)** support the legacy geocoding route.
 - **[aviationweather.gov](https://aviationweather.gov/data/api/)** for the
   CYOW METAR. Runway thresholds come from
   [OurAirports](https://ourairports.com/).

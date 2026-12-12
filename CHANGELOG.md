@@ -2,6 +2,91 @@
 
 What's new on [Flights Overhead](https://flights-overhead.vercel.app), newest first.
 
+## v0.9.0 · October 13, 2026
+
+### The radar is the page
+
+- The radar now leads the page, and everything else follows it.
+- Each plane is drawn as a top-down outline of its kind: light single,
+  twin turboprop, four-prop, rear-engine jet, narrowbody, widebody or
+  four-engine jet, sized against the others.
+- Every runway end has a dotted centreline out to the edge of the radar,
+  coloured for arrivals or departures when that end is in use.
+- Departures are amber outlines, so they stand apart from arrivals without
+  relying on colour alone.
+- Labels on the radar stay out of each other's way and away from the
+  runway numbers, and turn away from the edge.
+- A tap picks the nearest plane, so small targets are easier to hit.
+
+### Honest status
+
+- The status dot and the sweep follow the real state of the flight feed,
+  and show how old the latest data is.
+- If the feed goes down, a banner says what's wrong, but only after a
+  second failed update, so a single hiccup doesn't raise an alarm.
+- When the sky is quiet, the radar says so instead of looking broken.
+
+### On phones
+
+- A plane you tap opens in a sheet along the bottom of the screen, with the
+  radar still in view above it.
+
+### Easier for everyone
+
+- Screen readers hear each plane's full name and whether it's selected,
+  and Learning Centre topics are proper headings.
+- A skip link jumps straight to the content, and a live list announces
+  the flights on the radar.
+- Buttons and other touch targets are at least 44 pixels.
+- The Learning Centre has a flight picker.
+
+### Also
+
+- The light theme and its toggle are gone. The site is dark only.
+- The footer is now just studiolittle.ca and the adsb.lol credit.
+
+## v0.8.0 · September 14, 2026
+
+### A sky behind the radar
+
+- At night a field of stars sits behind the dashboard. By day it's a warm,
+  sunlit background.
+- The site switches between day and night by Ottawa time: light from 7 a.m.
+  to 7 p.m., dark otherwise. The toggle is bigger and easier to hit.
+- A themed loading screen shows while the dashboard starts up.
+
+### Two tabs
+
+- The dashboard and the Learning Centre now sit on their own tabs.
+
+### Who else is watching
+
+- A small counter shows how many people have the radar open right now.
+
+### Simpler airport details
+
+- **Airport Conditions** is now **Airport details**: the runway in use,
+  the likely landing and departure runways, and the weather.
+- The Ottawa local time moves up beside the radar.
+
+### Overhead alerts are gone
+
+- The "Overhead now" alert and its highlight have been removed.
+
+### Also
+
+- Bigger, clearer type across the dashboard.
+- Faint text is easier to read, every section has a proper heading, and the
+  page no longer scrolls sideways on narrow phones.
+- The footer credit is simpler: "Flight data by adsb.lol".
+
+## v0.7.1 · September 13, 2026
+
+- If the weather report times out, Airport Conditions now says so in plain
+  words instead of showing a technical error message.
+- Two aircraft fun facts (the DHC-2 Beaver and the Cessna Caravan) no
+  longer make claims we couldn't back up.
+
 ## v0.7.0 · September 11, 2026
 
 ### A radar that detects
