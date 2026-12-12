@@ -46,7 +46,6 @@ off the client and cache aggressively:
 | Route | Purpose |
 | --- | --- |
 | `/api/flights` | Live positions, plus range/bearing, airframe, route and phase |
-| `/api/presence` | Live viewer count, backed by Upstash Redis in production |
 | `/api/weather` | Latest CYOW METAR (wind, visibility, altimeter), cached 5 min |
 
 ### Data sources

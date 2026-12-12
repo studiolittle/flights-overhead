@@ -112,16 +112,6 @@ body {
   transition: opacity 300ms ease;
 }
 .app-loader-ready { opacity: 0; pointer-events: none; }
-.app-loader-icon {
-  display: grid;
-  place-items: center;
-  width: 64px;
-  height: 64px;
-  margin-bottom: 8px;
-  border-radius: 20px;
-  background: var(--c-accent);
-  color: var(--c-on-accent);
-}
 .app-loader-track {
   width: 120px;
   height: 3px;

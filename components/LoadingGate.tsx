@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
-import { Broadcast } from "@phosphor-icons/react/dist/ssr";
 
 export function LoadingGate({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
@@ -37,7 +36,6 @@ export function LoadingGate({ children }: { children: ReactNode }) {
     <>
       {!removed && (
         <div role="status" aria-live="polite" className={`app-loader ${ready ? "app-loader-ready" : ""}`}>
-          <span className="app-loader-icon"><Broadcast size={32} weight="bold" aria-hidden="true" /></span>
           <p className="type-heading text-[length:var(--type-3)]">Flights Overhead</p>
           <p className="text-[length:var(--type-small)] text-ink-dim">Getting the radar ready…</p>
           <span className="app-loader-track" aria-hidden="true" />
