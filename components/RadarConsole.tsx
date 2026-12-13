@@ -354,7 +354,7 @@ export function RadarConsole() {
               })}
               {data && !offline && live.length === 0 && (
                 <p className="max-w-[60ch] text-[length:var(--type-small)] leading-relaxed text-ink-dim">
-                  Quiet sky over Ottawa. Nothing is in range right now, and the radar is still listening. New aircraft appear the moment the sweep finds them.
+                  Quiet sky over Ottawa. Nothing is in range right now. Checking for new aircraft every {Math.round(POLL_MS / 1000)} seconds.
                 </p>
               )}
             </section>

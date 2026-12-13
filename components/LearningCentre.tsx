@@ -165,8 +165,7 @@ function LearningCentreBody({
                 Every aircraft carries a box that announces its identity roughly
                 once per second, and this code is the unique fingerprint in that
                 signal. Anyone with a cheap antenna can pick it up, which is why
-                flight tracking is a backyard hobby.{" "}
-                <strong>No radar dish required.</strong>
+                flight tracking is a backyard hobby.
               </>
             }
           />
@@ -176,7 +175,7 @@ function LearningCentreBody({
             blurb="Roughly how heavy the plane is. A Large jet weighs about as much as 15 to 60 pickup trucks."
             more={
               <>
-                Weight isn&rsquo;t trivia, it&rsquo;s spacing. Big aircraft leave
+                Weight decides spacing. Big aircraft leave
                 invisible horizontal whirlwinds spinning off their wingtips,
                 called <strong>wake turbulence</strong>, that can roll a smaller
                 plane flying through them. So controllers leave bigger gaps
@@ -299,8 +298,7 @@ function LearningCentreBody({
               <>
                 Aircraft designs stay in production for decades. The Boeing 737
                 first flew passengers in 1968 and new ones still roll out of the
-                factory. <strong>An old design doesn&rsquo;t mean an old plane.</strong>{" "}
-                The one overhead might have left the factory last year.
+                factory. The one overhead might have left the factory last year.
               </>
             }
           />
@@ -345,7 +343,7 @@ function LearningCentreBody({
                 This one blows from the northwest at about 26 km/h, with gusts to
                 43. Planes take off and land <strong>into</strong> the wind,
                 because air flowing over the wings gives them lift at a lower
-                ground speed. A free head start at both ends.
+                ground speed.
               </>
             }
           />
@@ -446,22 +444,18 @@ function LearningCentreBody({
 
         <GlossarySection
           title="Where the data comes from"
-          summary="Who is actually tracking these planes"
+          summary="Who is tracking these planes"
         >
           <FieldRow
             label="LIVE FEED"
             example="ADSB.LOL"
-            blurb="A volunteer network of hobbyists with antennas on their roofs, pooling what they hear. Nobody is being paid."
+            blurb="A volunteer network of hobbyists with antennas on their roofs, pooling what they hear, unpaid."
             more={
               <>
                 Each receiver picks up the transponder broadcasts of planes
                 nearby and shares them with a free community feed. Routes,
                 registrations and photos come from adsbdb, another community
-                database.{" "}
-                <strong>
-                  Every dot on this page exists because someone put an antenna on
-                  their roof.
-                </strong>
+                database.
               </>
             }
           />
