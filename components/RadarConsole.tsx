@@ -385,6 +385,7 @@ export function RadarConsole() {
             <a href="https://studiolittle.ca" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 transition-colors hover:text-accent-ink focus-visible:outline-2 focus-visible:outline-accent-ink">Studio Little</a>
           </span>
         </p>
+        <a href="/planes-over-ottawa" className="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-accent-ink">Why are planes over my house?</a>
         <a href="https://adsb.lol" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-accent-ink">Flight data by adsb.lol</a>
       </footer>
     </main>

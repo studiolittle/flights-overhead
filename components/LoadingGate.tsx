@@ -1,8 +1,16 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
+import { usePathname } from "next/navigation";
 
 export function LoadingGate({ children }: { children: ReactNode }) {
+  // Only the radar waits for live data; article pages show straight away.
+  const gated = usePathname() === "/";
+  if (!gated) return <>{children}</>;
+  return <Gate>{children}</Gate>;
+}
+
+function Gate({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [removed, setRemoved] = useState(false);
 
