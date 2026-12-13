@@ -48,5 +48,5 @@ export const DEFAULT_STATION: Station = {
   query: null,
 };
 
-/** Hosted feedback form (Tally) linked from the footer. Keeps Jesse's email off the page. */
-export const FEEDBACK_URL = "https://tally.so/r/TODO";
+/** Hosted feedback form (Google Form, emails Jesse on each response) linked from the footer. Keeps his email off the page. */
+export const FEEDBACK_URL = "https://docs.google.com/forms/d/e/1FAIpQLSe-npNVrYdaUuQ3yYss7LBNGBLA12gc4OrGQXITG7Zj1Yq4ig/viewform";
