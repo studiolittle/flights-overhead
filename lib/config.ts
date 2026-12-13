@@ -47,3 +47,6 @@ export const DEFAULT_STATION: Station = {
   label: `${HOME_AIRPORT.name} airport (${HOME_AIRPORT.iata})`,
   query: null,
 };
+
+/** Hosted feedback form (Tally) linked from the footer. Keeps Jesse's email off the page. */
+export const FEEDBACK_URL = "https://tally.so/r/TODO";

@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AirplaneLanding, AirplaneTakeoff, WarningCircle } from "@phosphor-icons/react/dist/ssr";
 import { bearingDeg, haversineKm, project } from "@/lib/geo";
-import { HOME_AIRPORT } from "@/lib/config";
+import { FEEDBACK_URL, HOME_AIRPORT } from "@/lib/config";
 import type { ApiResponse, Contact } from "@/lib/types";
 import { ConditionsPanel, LocalTime, RadarPanel, type FeedStatus } from "./AirportPanel";
 import { flightTitle } from "@/lib/aircraft";
@@ -385,7 +385,10 @@ export function RadarConsole() {
             <a href="https://studiolittle.ca" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 transition-colors hover:text-accent-ink focus-visible:outline-2 focus-visible:outline-accent-ink">Studio Little</a>
           </span>
         </p>
-        <a href="https://adsb.lol" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-accent-ink">Flight data by adsb.lol</a>
+        <div className="flex flex-wrap items-center gap-x-6">
+          <a href={FEEDBACK_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline underline-offset-4 transition-colors hover:text-accent-ink focus-visible:outline-2 focus-visible:outline-accent-ink">Report a bug or idea</a>
+          <a href="https://adsb.lol" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-accent-ink">Flight data by adsb.lol</a>
+        </div>
       </footer>
     </main>
   );
