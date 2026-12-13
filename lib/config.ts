@@ -47,3 +47,6 @@ export const DEFAULT_STATION: Station = {
   label: `${HOME_AIRPORT.name} airport (${HOME_AIRPORT.iata})`,
   query: null,
 };
+
+/** Hosted feedback form (Google Form, emails Jesse on each response) linked from the footer. Keeps his email off the page. */
+export const FEEDBACK_URL = "https://docs.google.com/forms/d/e/1FAIpQLSe-npNVrYdaUuQ3yYss7LBNGBLA12gc4OrGQXITG7Zj1Yq4ig/viewform";
